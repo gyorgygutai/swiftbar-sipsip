@@ -19,6 +19,19 @@ Plugin conventions:
 - Icons live in `assets/` — script resolves them via `readlink -f` to real path then `assets/`. Emoji fallback if icon missing.
 - SwiftBar shows any non-hidden non-executable file in the bar — keep support files as dotfiles.
 
+## Plugin State
+
+Three-state toggle cycle via icon click:
+
+- **Off** (default) — do nothing.
+- **On-timed** — auto-resets to Off on the next 30s tick. The 30s refresh interval *is* the timer.
+- **On** — stays on indefinitely. Only exit is manual click to cycle back.
+
+Toggle order: `Off → On-timed → On → Off`.
+State persisted in `.sipsip_state` (single integer: `0`, `1`, `2`).
+
+The 30s plugin interval drives the on-timed auto-reset — no background timer or cron needed.
+
 ## Menu bar icons
 
 Full pipeline is `tools/make_swiftbar_icon.sh <raw.png> <name>` → writes `sipsip_<name>_icon-<name>.png` beside the raw.
