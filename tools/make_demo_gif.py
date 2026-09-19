@@ -10,7 +10,7 @@ press-pulse (shrink + dim) sells the click. Frames are drawn with PIL,
 encoded with ffmpeg two-pass palettegen.
 
 Usage:
-    python3 tools/make_demo_gif.py [--out assets/caffeinete_demo.gif] [--size 320]
+    python3 tools/make_demo_gif.py [--out assets/sipsip_demo.gif] [--size 320]
 """
 
 import argparse
