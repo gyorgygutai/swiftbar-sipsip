@@ -52,4 +52,4 @@ else
 fi
 
 IMAGE_B64=$(img_b64 "$ICON")
-echo "| image=$IMAGE_B64 templateImage=true bash=$0 param1=toggle terminal=false refresh=true"
+echo "| templateImage=$IMAGE_B64 bash=$0 param1=toggle terminal=false refresh=true"
