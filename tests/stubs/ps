@@ -1,0 +1,4 @@
+#!/bin/sh
+
+[ "${2:-}" = "${FAKE_PS_PID:-}" ] || exit 1
+printf '%s\n' "${FAKE_PS_OUTPUT:-}"

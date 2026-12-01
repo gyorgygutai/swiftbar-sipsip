@@ -1,0 +1,5 @@
+Assertion status system-wide:
+   PreventUserIdleDisplaySleep    1
+   PreventUserIdleSystemSleep     0
+Listed by owning process:
+   pid 123(caffeinate): PreventUserIdleDisplaySleep named: "test fixture"

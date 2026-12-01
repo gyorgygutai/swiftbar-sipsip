@@ -1,0 +1,5 @@
+Assertion status system-wide:
+   PreventUserIdleDisplaySleep    0
+   PreventUserIdleSystemSleep     1
+Listed by owning process:
+   pid 234(test): PreventUserIdleSystemSleep named: "test fixture"

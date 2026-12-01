@@ -18,6 +18,10 @@ Plugin conventions:
 - Menu actions: `bash=$0 param1=... terminal=false refresh=true`.
 - Icons live in `assets/` — script resolves them via `readlink -f` to real path then `assets/`. Emoji fallback if icon missing.
 - SwiftBar shows any non-hidden non-executable file in the bar — keep support files as dotfiles.
+- `MODE` in `sipsip.30s.sh` accepts only `LOCAL` or `GLOBAL`.
+- `LOCAL` reports SipSip's own timer; `GLOBAL` reports active macOS display-sleep assertions.
+- Both modes may control only SipSip's tracked `caffeinate` PID; global status does not mean global process control.
+- Run `tests/run.sh`; tests use fixtures and never invoke real power-management commands.
 
 ## Plugin State
 
