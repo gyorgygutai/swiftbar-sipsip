@@ -41,7 +41,7 @@ Full pipeline is `tools/make_swiftbar_icon.sh <raw.png> <name>` → writes `sips
 - **Rules that were learned the hard way**:
   - NEVER `-negate` after alpha exists — it flips the alpha channel → white shapes / inverted transparency.
   - 44px at default 72 DPI renders DOUBLE size in the bar → density MUST be 144.
-  - Active + inactive BOTH render as `templateImage=` (macOS auto-tints white in dark / black in light). Inactive is dimmed alpha-only: `-channel A -evaluate multiply 0.65 +channel`. No gray colorize, no `image=` for the bar.
+  - Active + inactive BOTH render as `templateImage=` (macOS auto-tints white in dark / black in light). Dim/unfilled icon areas use 20% alpha; filled areas remain 100% opaque. Apply dimming through alpha only—no gray colorize, no `image=` for the bar.
 - **Verify every output**: 44x44 px, 144 DPI, `hasAlpha yes`, corner alpha=0, glyph alpha=1. The script checks all of these and exits non-zero on failure.
 
 ## Rebuilding
