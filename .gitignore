@@ -1,3 +1,4 @@
 *.state
+.sipsip_state
 .DS_Store
 .caffeinete_state
